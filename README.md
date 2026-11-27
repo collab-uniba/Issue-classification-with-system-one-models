@@ -19,6 +19,7 @@ Replication material for:
   - [6. Evaluate a model](#6-evaluate-a-model)
   - [7. Output files](#7-output-files)
   - [8. Troubleshooting](#8-troubleshooting)
+  - [9. Results](#9-results)
 ---
  
 ## Datasets
@@ -271,3 +272,6 @@ results/ft23/23/
 | Dependency conflicts | Install into a dedicated environment ([step 1](#1-environment-setup)), separate from SetFit. |
 | Windows: `OSError 1455` (paging file too small) | Increase the Windows page file, or run on Linux. |
  
+
+### 9. Results
+The experimental results for the NLBSE’23 and NLBSE’24 benchmarks are provided in 'LayaTrain' directory. They include comparisons between Vanilla Laya, fine-tuned Laya configurations, and encoder-based classifiers. The evaluation focuses on classification performance, the impact of transfer learning, and computational efficiency in terms of training and inference time.
