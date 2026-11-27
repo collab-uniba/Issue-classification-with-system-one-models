@@ -1,0 +1,70 @@
+\begin{table*}[htbp]
+\centering
+\caption{Classification performance of Laya and encoder-based
+models on the NLBSE'24 test dataset. The best reported 
+F1-scores are highlighted in bold.}
+\label{tab:nlbse24_results}
+
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.2}
+
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Model} &
+\multicolumn{3}{c}{\textbf{Per-class F1-score}} &
+\multicolumn{2}{c}{\textbf{Overall F1-score}} \\
+\cmidrule(lr){2-4}
+\cmidrule(lr){5-6}
+
+& \textbf{Bug}
+& \textbf{Feature}
+& \textbf{Question}
+& \textbf{Micro}
+& \textbf{Macro} \\
+\midrule
+
+Laya (FT-22 $\rightarrow$ FT-24)
+& \textbf{0.85} & 0.85 & \textbf{0.80} 
+& \textbf{0.83} & \textbf{0.83} \\
+
+All-MPNet
+& 0.84 & 0.85 & 0.79 
+& \textbf{0.83} & \textbf{0.83} \\
+
+COLLAB MPNet
+& 0.83 & \textbf{0.86} & 0.77 & 0.82 & 0.82 \\
+
+Laya (FT-24)
+& 0.83 & 0.85 & 0.76 & 0.81 & 0.81 \\
+
+RoBERTa
+& 0.80 & 0.81 & 0.74 & 0.78 & 0.78 \\
+
+Laya (FT-22)
+& 0.72 & 0.84 & 0.50 & 0.71 & 0.68 \\
+
+Vanilla Laya
+& 0.63 & 0.72 & 0.28 & 0.59 & 0.55 \\
+
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+
+\vspace{2mm}
+\begin{minipage}{\textwidth}
+\small
+\textit{Note:} These results suggest that Laya 
+(FT-22 $\rightarrow$ FT-24) benefits from prior fine-tuning 
+on NLBSE'22, achieving a higher macro F1-score of 0.8327 
+compared to 0.8111 for Laya (FT-24). Improvements are 
+observed across all three issue categories, with the 
+largest gain in question classification. Furthermore, 
+the model achieves competitive performance with All-MPNet 
+and outperforms COLLAB MPNet and RoBERTa in macro F1.
+These findings further support the potential benefits 
+of prior fine-tuning for subsequent adaptation to 
+NLBSE'24.
+\end{minipage}
+
+\end{table*}

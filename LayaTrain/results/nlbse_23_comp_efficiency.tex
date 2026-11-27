@@ -1,0 +1,42 @@
+\begin{table}[htbp]
+\centering
+\caption{Computational efficiency of Laya and encoder-based 
+models on NLBSE'23. All times are reported in seconds, 
+with the lowest values highlighted in bold.}
+\label{tab:nlbse23_efficiency}
+
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.2}
+
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Model} & \textbf{Training (s)} & \textbf{Inference (s)} \\
+\midrule
+
+Laya (FT-23)
+& \textbf{15.31} & 2.0547 \\
+
+Laya (FT-22 $\rightarrow$ FT-23)
+& 15.55 & 2.1000 \\
+
+COLLAB MPNet
+& 139.9219 & 0.5454 \\
+
+All-MPNet
+& 117.4405 & \textbf{0.5040} \\
+
+RoBERTa
+& 35.7308 & 0.6739 \\
+
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+
+\vspace{2mm}
+\begin{minipage}{\linewidth}
+\small
+\textit{Note:} All models were evaluated on 17GB NVIDIA H200-17C
+\end{minipage}
+
+\end{table}
