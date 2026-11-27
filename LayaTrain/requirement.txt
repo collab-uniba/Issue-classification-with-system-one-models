@@ -1,1 +1,10 @@
 laya
+torch
+transformers
+tokenizers
+huggingface-hub
+safetensors
+numpy
+pandas
+scikit-learn
+tqdm
